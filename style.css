@@ -1,0 +1,57 @@
+h1{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+h2{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left; 
+}
+
+p{
+  padding: 8px; 
+  margin: 5px;
+  font-size: 20px;
+  text-align: left;
+
+}
+
+input{
+    border-radius: 20px;
+    padding: 15px;
+    margin: 20px;
+    text-align: center;
+    height: 0.5cm;
+    width: 9cm;
+}
+
+textarea{
+    border-radius: 20px;
+    padding: 25px;
+    margin: 10px;
+    text-align: center;
+    width: 9cm;
+}
+
+button{
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    background-color: rgb(0, 109, 128);
+    width: 6cm;
+    
+}
+
+body{
+    background-color: white;
+}
+.school{
+    margin: 15px auto;
+    width: 30%;
+    padding: 10px;
+    max-width: 400px;
+    background-color: blue;
+}
